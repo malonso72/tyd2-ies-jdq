@@ -112,7 +112,7 @@
       <h3>Valores</h3>
       <div class="tr-sl a"><label for="s1" id="l1"></label><input type="range" id="s1"><span class="v" id="v1"></span></div>
       <div class="tr-sl b"><label for="s2" id="l2"></label><input type="range" id="s2"><span class="v" id="v2"></span></div>
-      <div class="tr-sl a"><label for="sn">Velocidad n₁</label><input type="range" id="sn" min="10" max="600" step="10"><span class="v" id="vn"></span></div>
+      <div class="tr-sl a"><label for="sn">Velocidad n₁</label><input type="range" id="sn" min="5" max="120" step="5"><span class="v" id="vn"></span></div>
       <div class="tr-fila">
         <button class="tr-btn peq" data-pre="red">Reductor</button>
         <button class="tr-btn peq" data-pre="mul">Multiplicador</button>
@@ -246,7 +246,7 @@ function actualiza(remontar){
   document.getElementById('tipo').innerHTML=s.nom+'<small>'+(S.sis==='cor'&&S.cruz?'Ejes separados · sentido contrario (correa cruzada)':s.sub)+'</small>';
   document.querySelectorAll('[data-sis]').forEach(b=>b.classList.toggle('on',b.dataset.sis===S.sis));
   ['s1','s2'].forEach((id,j)=>{const e=document.getElementById(id);e.min=s.min;e.max=s.max;e.step=s.paso;e.value=(inc==='a'&&!j)||(inc==='b'&&j)?(s.min+s.max)/2:(j?B:A);});
-  document.getElementById('sn').value=inc==='n1'?300:S.n1;
+  document.getElementById('sn').value=inc==='n1'?60:S.n1;
   document.getElementById('l1').textContent=(s.dientes?'Dientes ':'Diámetro ')+sym+'₁';
   document.getElementById('l2').textContent=(s.dientes?'Dientes ':'Diámetro ')+sym+'₂';
   document.getElementById('v1').textContent=inc==='a'?'?':A+(s.dientes?'':' mm');
@@ -269,7 +269,8 @@ function actualiza(remontar){
       ' Por cada vuelta de la rueda 1, la 2 da '+fmt(i,2)+(Math.abs(i-1)<1e-9?' vuelta.':' vueltas.');
   }
   // cámara lenta: que la rueda más rápida no pase de 1 vuelta por segundo
-  const vmax=Math.max(S.n1,N2)/60;S.f=Math.min(1,1/vmax);
+  // cámara lenta fija (×1/4) para que se note cualquier cambio de velocidad o de tamaño; solo se reduce más si la rueda rápida pasara de 2,5 vueltas por segundo
+  const vmax=Math.max(S.n1,N2)/60;S.f=Math.min(0.25,2.5/vmax);
   document.getElementById('lenta').textContent=enReto?'⏸ Animación detenida':(S.f<1?'Animación a cámara lenta (×1/'+fmt(1/S.f,1)+')':'Animación a velocidad real');
   document.getElementById('b-pausa').textContent=S.pausa?'▶ Seguir':'⏸ Pausa';
   if(remontar!==false)monta();else etiquetas(),pon();
@@ -295,8 +296,8 @@ function empiezaReto(){
     const inc=tipos[R_(tipos.length)];
     const A=s.dientes?(k==='eng'?10+R_(41):10+R_(41)):(2+R_(19))*10,B=s.dientes?10+R_(51):(2+R_(19))*10;
     if(A===B||A<s.min||B<s.min||A>s.max||B>s.max)continue;
-    const N1=(1+R_(30))*20,N2=N1*A/B;
-    if(N2!==Math.round(N2)||N2<10||N2>3000)continue;
+    const N1=(1+R_(24))*5,N2=N1*A/B;
+    if(N2!==Math.round(N2)||N2<2||N2>1200)continue;
     t={inc,k,A,B,N1,N2};}
   if(!t)t={inc:'n2',k:'eng',A:15,B:45,N1:120,N2:40};
   S.sis=t.k;S.a[t.k]=t.A;S.b[t.k]=t.B;S.n1=t.N1;S.th=0;S.cruz=false;
