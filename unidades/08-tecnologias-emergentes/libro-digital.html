@@ -50,7 +50,7 @@ table.tipo-tabla tr:nth-child(even){background:#FAFAFA}
 .tech-card h4{font-family:var(--cond);color:var(--principal);margin:0 0 6px;font-size:1rem}
 .tech-card p{margin:0;font-size:.9rem;color:var(--texto2);line-height:1.5}
 
-.huella-lista{list-style:none;padding:0;margin:14px 0}
+.huella-lista,.apartado .huella-lista{list-style:none;padding:0;margin:14px 0}
 .huella-lista li{padding:8px 14px;background:#F4F6F9;margin-bottom:6px;border-radius:6px;font-size:.94rem;line-height:1.5;display:flex;gap:10px;align-items:flex-start}
 .huella-lista li::before{content:"▸";color:var(--principal);font-weight:700;font-size:1rem;line-height:1.4}
 
@@ -180,19 +180,19 @@ table.tipo-tabla tr:nth-child(even){background:#FAFAFA}
     <p>Un <strong>deepfake</strong> es un vídeo, audio o imagen falsa creada con IA que imita a una persona real. La voz, la cara, los gestos: todo parece auténtico.</p>
 
     <h3>Aplicaciones legítimas</h3>
-    <div class="huella-lista">
+    <ul class="huella-lista">
       <li>Cine: rejuvenecer actores, doblar sin perder labios.</li>
       <li>Educación: histórico contado por el propio personaje.</li>
       <li>Accesibilidad: sintetizar la voz de alguien que ha perdido el habla.</li>
-    </div>
+    </ul>
 
     <h3>Usos abusivos (mucho más comunes)</h3>
-    <div class="huella-lista">
+    <ul class="huella-lista">
       <li><strong>Estafas</strong>: imitan la voz de un familiar para pedir dinero urgente.</li>
       <li><strong>Bulos políticos</strong>: vídeo falso de un político diciendo lo que nunca dijo.</li>
       <li><strong>Pornografía sin consentimiento</strong>: poner la cara de una persona en cuerpo ajeno.</li>
       <li><strong>Acoso escolar</strong>: hacer "vídeos vergonzosos" falsos de compañeros.</li>
-    </div>
+    </ul>
 
     <div class="callout callout-danger">
       <span class="ic">🚨</span>
@@ -200,14 +200,14 @@ table.tipo-tabla tr:nth-child(even){background:#FAFAFA}
     </div>
 
     <h3>Cómo detectar un deepfake</h3>
-    <div class="huella-lista">
+    <ul class="huella-lista">
       <li><strong>Parpadeo raro o ausente</strong> en vídeos antiguos generados.</li>
       <li><strong>Sombras y reflejos</strong> que no encajan en la cara.</li>
       <li><strong>Dientes y orejas</strong>: la IA las dibuja con poca precisión.</li>
       <li><strong>Bordes del pelo</strong>: el "corte" suele tener artefactos.</li>
       <li><strong>El audio</strong>: tono plano, sin titubeos naturales.</li>
       <li><strong>Búsqueda inversa</strong>: si el vídeo es real, otro medio fiable lo tendría también.</li>
-    </div>
+    </ul>
   </section>
 
 
@@ -223,12 +223,12 @@ table.tipo-tabla tr:nth-child(even){background:#FAFAFA}
 
     <h3>3. Cuidado con qué le cuentas</h3>
     <p>Cuando escribes a ChatGPT, tus mensajes se guardan en servidores de la empresa. No le pegues:</p>
-    <div class="huella-lista">
+    <ul class="huella-lista">
       <li>Datos personales (DNI, dirección, teléfono).</li>
       <li>Contraseñas o información de tarjetas.</li>
       <li>Información confidencial de tu familia o del centro.</li>
       <li>Fotos privadas tuyas o de otros.</li>
-    </div>
+    </ul>
 
     <div class="callout callout-ok">
       <span class="ic">💡</span>
@@ -264,14 +264,14 @@ table.tipo-tabla tr:nth-child(even){background:#FAFAFA}
     <p>El <strong>hogar inteligente</strong> (o <em>domótica</em>) es la aplicación del IoT a la vivienda. Aparatos cotidianos que se controlan desde el móvil o por voz.</p>
 
     <h3>Ejemplos típicos</h3>
-    <div class="huella-lista">
+    <ul class="huella-lista">
       <li><strong>Luces inteligentes</strong>: encender, apagar, cambiar de color y programar desde el móvil.</li>
       <li><strong>Termostato inteligente</strong>: aprende cuándo estás en casa y regula la calefacción.</li>
       <li><strong>Asistentes de voz</strong>: Alexa, Google Home, Siri. Activan otros dispositivos al hablarles.</li>
       <li><strong>Cámaras y alarmas</strong>: vigilan la casa y mandan alerta al móvil.</li>
       <li><strong>Robot aspirador</strong>: limpia solo siguiendo un mapa de la casa.</li>
       <li><strong>Persianas y enchufes</strong>: se controlan a distancia.</li>
-    </div>
+    </ul>
 
     <div class="pro-contra">
       <div class="pro">
@@ -341,13 +341,13 @@ table.tipo-tabla tr:nth-child(even){background:#FAFAFA}
     </table>
 
     <h3>Aplicaciones reales</h3>
-    <div class="huella-lista">
+    <ul class="huella-lista">
       <li><strong>Educación</strong>: visitar el Antiguo Egipto o el interior del cuerpo humano en VR.</li>
       <li><strong>Medicina</strong>: simuladores quirúrgicos, tratamiento de fobias, rehabilitación.</li>
       <li><strong>Industria</strong>: entrenamiento de mecánicos, mantenimiento guiado con AR.</li>
       <li><strong>Diseño y arquitectura</strong>: visitar un edificio antes de construirlo.</li>
       <li><strong>Videojuegos</strong>: experiencias mucho más inmersivas.</li>
-    </div>
+    </ul>
 
     <div class="callout callout-warn">
       <span class="ic">⚠️</span>
@@ -369,14 +369,14 @@ table.tipo-tabla tr:nth-child(even){background:#FAFAFA}
     </ol>
 
     <h3>¿Para qué se usa?</h3>
-    <div class="huella-lista">
+    <ul class="huella-lista">
       <li><strong>Prototipos rápidos</strong>: probar un diseño antes de fabricar en serie.</li>
       <li><strong>Piezas personalizadas</strong>: prótesis adaptadas, audífonos, plantillas ortopédicas.</li>
       <li><strong>Recambios</strong>: imprimir piezas de electrodomésticos descatalogados.</li>
       <li><strong>Construcción</strong>: ya hay casas impresas en 3D con hormigón.</li>
       <li><strong>Espacio</strong>: las estaciones espaciales imprimen sus propias piezas.</li>
       <li><strong>Educación</strong>: tu instituto puede tener una y la usaréis en proyectos.</li>
-    </div>
+    </ul>
   </section>
 
 
@@ -445,12 +445,12 @@ table.tipo-tabla tr:nth-child(even){background:#FAFAFA}
 
     <h3>Big Data</h3>
     <p><strong>Big Data</strong> es el manejo de cantidades enormes de datos para sacar conclusiones. Las empresas (Google, Amazon, Meta) saben:</p>
-    <div class="huella-lista">
+    <ul class="huella-lista">
       <li>Qué buscas, qué compras, dónde vas, con quién hablas.</li>
       <li>A qué hora estás más activo, cuánto duermes.</li>
       <li>Qué cosas te enganchan en redes (y te ponen más).</li>
       <li>Predicciones sobre lo que comprarás antes que tú mismo lo decidas.</li>
-    </div>
+    </ul>
 
     <p>El Big Data es muy potente para investigación médica, predicción del clima o optimización del tráfico. También es la base del modelo de negocio de muchas empresas que <em>te ofrecen servicios gratis</em>: el producto eres tú.</p>
   </section>
@@ -461,23 +461,23 @@ table.tipo-tabla tr:nth-child(even){background:#FAFAFA}
     <p>Estas tecnologías están cambiando el mercado laboral muy rápido. Algunas profesiones desaparecerán, otras nuevas aparecerán. La regla general: <strong>las tareas repetitivas y predecibles se automatizan; las creativas y de trato humano resisten</strong>.</p>
 
     <h3>Profesiones que pierden empleo (parcial o total)</h3>
-    <div class="huella-lista">
+    <ul class="huella-lista">
       <li>Cajeros, taquilleros, peajes (cajeros automáticos, tarjetas, lectura de matrículas).</li>
       <li>Conductores de larga distancia (vehículos autónomos, a medio plazo).</li>
       <li>Traductores básicos (DeepL, Google Translate).</li>
       <li>Telemarketing y servicios al cliente nivel 1 (chatbots de IA).</li>
       <li>Diseñadores de imágenes de stock (IA generativa).</li>
-    </div>
+    </ul>
 
     <h3>Profesiones que crecen</h3>
-    <div class="huella-lista">
+    <ul class="huella-lista">
       <li>Programadores, científicos de datos, especialistas en IA.</li>
       <li>Ciberseguridad y forense digital.</li>
       <li>Especialistas en salud mental, profesores, cuidadores.</li>
       <li>Ingenieros de robótica y bioingenieros.</li>
       <li>Creadores de contenido digital (con criterio).</li>
       <li>Oficios con manos: fontanería, electricidad, carpintería (difíciles de robotizar).</li>
-    </div>
+    </ul>
 
     <div class="callout callout-info">
       <span class="ic">🎯</span>
