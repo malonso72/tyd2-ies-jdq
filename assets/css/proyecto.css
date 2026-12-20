@@ -22,7 +22,7 @@ main.proyecto{max-width:880px;margin:0 auto;background:#fff;box-shadow:0 6px 48p
 
 /* ── Apartados del proyecto ── */
 .proyecto h2{font-family:var(--cond);font-size:1.5rem;color:var(--principal);margin:28px 0 12px;padding-bottom:6px;border-bottom:2px solid var(--principal)}
-.proyecto h3{font-family:var(--cond);font-size:1.15rem;color:var(--acento);margin:18px 0 8px;padding-left:10px;border-left:4px solid var(--principal)}
+.proyecto h3{font-family:var(--cond);font-size:1.15rem;color:#B35A00;margin:18px 0 8px;padding-left:10px;border-left:4px solid var(--principal)}
 .proyecto p{margin:0 0 10px;line-height:1.7}
 .proyecto ul,.proyecto ol{margin:0 0 14px 24px;line-height:1.65}
 .proyecto li{margin-bottom:5px}

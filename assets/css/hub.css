@@ -48,7 +48,7 @@ html,body{min-height:100vh;background:radial-gradient(circle at top,#F9FBFE 0,#F
 .bk{font-weight:700;font-size:.96rem;color:var(--principal);line-height:1.18;font-family:var(--cond);letter-spacing:.01em}
 .bc.tipo-tool .bk{color:#1A6B3A}
 .bc.tipo-proyecto .bk{color:#C0321E}
-.bc.tipo-pdf .bk{color:var(--acento)}
+.bc.tipo-pdf .bk{color:#B35A00}
 .bn{font-size:.74rem;color:var(--t2);line-height:1.42;font-family:var(--sans)}
 
 /* ── Etiqueta de unidad ── */
@@ -90,7 +90,7 @@ html,body{min-height:100vh;background:radial-gradient(circle at top,#F9FBFE 0,#F
 .aprender-card.hacer{border-top-color:var(--principal)}
 .aprender-card.evaluar{border-top-color:var(--verde)}
 .aprender-card h3{font-family:var(--cond);font-size:1rem;font-weight:700;color:var(--tx);margin-bottom:10px;display:flex;align-items:center;gap:6px}
-.aprender-card.saber h3{color:var(--acento)}
+.aprender-card.saber h3{color:#B35A00}
 .aprender-card.hacer h3{color:var(--principal)}
 .aprender-card.evaluar h3{color:var(--verde)}
 .aprender-card ul{list-style:none;padding:0;margin:0;font-size:.86rem;line-height:1.6}

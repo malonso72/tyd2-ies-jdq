@@ -27,7 +27,7 @@
   --cream-2: #efe7d4;
   --ink: #1a2238;
   --ink-soft: #3a4360;
-  --teja: #d2552a;
+  --teja: #d2552a; --teja-texto: #B8461F;
   --teja-soft: #e87a4e;
   --blue: #2c5f8d;
   --blue-soft: #3d7fb8;
@@ -119,7 +119,7 @@ aside .credit { margin-top: 24px; font-size: 11px; opacity: 0.4; line-height: 1.
 
 main { padding: 48px 56px 80px; min-width: 0; }
 header.hero { margin-bottom: 56px; padding-bottom: 32px; border-bottom: 1px dashed var(--line); }
-header.hero .eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 2px; color: var(--teja); margin-bottom: 12px; }
+header.hero .eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 2px; color: var(--teja-texto); margin-bottom: 12px; }
 header.hero h1 { font-family: 'Fraunces', serif; font-size: 56px; font-weight: 800; line-height: 1.05; letter-spacing: -0.02em; margin-bottom: 16px; }
 header.hero h1 em { font-style: italic; color: var(--teja); font-weight: 400; }
 header.hero p.lead { font-size: 18px; color: var(--ink-soft); max-width: 640px; }
@@ -151,7 +151,7 @@ header.hero .meta strong { color: var(--ink); font-weight: 600; }
 .parte-cabecera p { font-size: 16px; opacity: 0.85; max-width: 580px; position: relative; }
 
 .section { margin-bottom: 56px; scroll-margin-top: 24px; }
-.section-num { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 2px; color: var(--teja); text-transform: uppercase; margin-bottom: 8px; }
+.section-num { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 2px; color: var(--teja-texto); text-transform: uppercase; margin-bottom: 8px; }
 .section h3 { font-family: 'Fraunces', serif; font-size: 30px; font-weight: 700; line-height: 1.15; margin-bottom: 16px; color: var(--ink); }
 .section h4 { font-family: 'Fraunces', serif; font-size: 20px; font-weight: 600; margin: 28px 0 12px; color: var(--ink); }
 .section p { margin-bottom: 14px; color: var(--ink-soft); }
@@ -169,7 +169,7 @@ header.hero .meta strong { color: var(--ink); font-weight: 600; }
   margin: 20px 0;
   box-shadow: 0 4px 14px rgba(26,34,56,0.05);
 }
-.keybox .ktit { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 2px; color: var(--teja); text-transform: uppercase; margin-bottom: 8px; }
+.keybox .ktit { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 2px; color: var(--teja-texto); text-transform: uppercase; margin-bottom: 8px; }
 .keybox p { margin-bottom: 8px; }
 .keybox p:last-child { margin-bottom: 0; }
 
@@ -184,7 +184,7 @@ header.hero .meta strong { color: var(--ink); font-weight: 600; }
 .callout-warn { background: rgba(232,182,71,0.10); border: 1px solid rgba(232,182,71,0.30); }
 .callout-warn p strong { color: #8a6d1a; }
 .callout-key { background: rgba(210,85,42,0.07); border: 1px solid rgba(210,85,42,0.20); }
-.callout-key p strong { color: var(--teja); }
+.callout-key p strong { color: var(--teja-texto); }
 
 .cols2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin: 22px 0; }
 .cols3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 18px; margin: 22px 0; }
@@ -196,7 +196,7 @@ header.hero .meta strong { color: var(--ink); font-weight: 600; }
   border: 1px solid var(--line);
   box-shadow: 0 4px 14px rgba(26,34,56,0.05);
 }
-.col-card h4 { font-family: 'Fraunces', serif; font-size: 19px; margin: 0 0 10px; color: var(--teja); }
+.col-card h4 { font-family: 'Fraunces', serif; font-size: 19px; margin: 0 0 10px; color: var(--teja-texto); }
 .col-card h4.azul { color: var(--blue); }
 .col-card h4.green { color: var(--ok); }
 .col-card h4.yellow { color: #8a6d1a; }
@@ -210,7 +210,7 @@ header.hero .meta strong { color: var(--ink); font-weight: 600; }
   padding: 2px 8px;
   border-radius: 4px;
   background: rgba(210,85,42,0.12);
-  color: var(--teja);
+  color: var(--teja-texto);
   margin-bottom: 8px;
   text-transform: uppercase;
 }
@@ -287,11 +287,11 @@ td strong { color: var(--ink); }
 .glos { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 24px; margin-top: 32px; }
 .glos h3 { font-family: 'Fraunces', serif; font-size: 22px; margin-bottom: 14px; color: var(--ink); }
 .glos dl { display: grid; gap: 12px; }
-.glos dt { font-family: 'Fraunces', serif; font-weight: 700; color: var(--teja); font-size: 16px; }
+.glos dt { font-family: 'Fraunces', serif; font-weight: 700; color: var(--teja-texto); font-size: 16px; }
 .glos dd { color: var(--ink-soft); font-size: 14.5px; margin-left: 0; }
 
 footer.book-foot { margin-top: 60px; padding-top: 28px; border-top: 1px dashed var(--line); text-align: center; font-size: 13px; color: var(--ink-soft); }
-footer.book-foot a { color: var(--teja); text-decoration: none; }
+footer.book-foot a { color: var(--teja-texto); text-decoration: none; }
 footer.book-foot a:hover { color: var(--teja-soft); }
 footer.book-foot .v { font-family: 'JetBrains Mono', monospace; font-size: 11px; opacity: 0.6; }
 
@@ -343,7 +343,7 @@ footer.book-foot .v { font-family: 'JetBrains Mono', monospace; font-size: 11px;
 .tipo-card .em { font-size: 32px; line-height: 1; margin-bottom: 8px; }
 .tipo-card h5 { font-family: 'Fraunces', serif; font-size: 16px; color: var(--ink); margin: 0 0 6px; }
 .tipo-card p { font-size: 13px; margin: 0 0 4px; line-height: 1.4; }
-.tipo-card .ej { font-size: 12px; color: var(--teja); font-style: italic; }
+.tipo-card .ej { font-size: 12px; color: var(--teja-texto); font-style: italic; }
 
 /* Esfuerzos visual */
 .esf-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 22px 0; }
@@ -354,7 +354,7 @@ footer.book-foot .v { font-family: 'JetBrains Mono', monospace; font-size: 11px;
   border-radius: 10px;
   padding: 14px 12px;
 }
-.esf-card h5 { font-family: 'Fraunces', serif; font-size: 15px; color: var(--teja); margin: 0 0 4px; }
+.esf-card h5 { font-family: 'Fraunces', serif; font-size: 15px; color: var(--teja-texto); margin: 0 0 4px; }
 .esf-card p { font-size: 13px; margin: 0 0 4px; line-height: 1.45; }
 .esf-card .ejemplo-mini { font-size: 12px; color: var(--ink-soft); font-style: italic; margin-top: 4px; }
 </style>

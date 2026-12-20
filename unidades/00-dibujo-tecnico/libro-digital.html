@@ -27,7 +27,7 @@
   --cream-2: #efe7d4;
   --ink: #1a2238;
   --ink-soft: #3a4360;
-  --teja: #d2552a;
+  --teja: #d2552a; --teja-texto: #B8461F;
   --teja-soft: #e87a4e;
   --blue: #2c5f8d;
   --blue-soft: #3d7fb8;
@@ -121,7 +121,7 @@ aside .credit { margin-top: 24px; font-size: 11px; opacity: 0.4; line-height: 1.
 /* ── MAIN ── */
 main { padding: 48px 56px 80px; min-width: 0; }
 header.hero { margin-bottom: 56px; padding-bottom: 32px; border-bottom: 1px dashed var(--line); }
-header.hero .eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 2px; color: var(--teja); margin-bottom: 12px; }
+header.hero .eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 2px; color: var(--teja-texto); margin-bottom: 12px; }
 header.hero h1 { font-family: 'Fraunces', serif; font-size: 56px; font-weight: 800; line-height: 1.05; letter-spacing: -0.02em; margin-bottom: 16px; }
 header.hero h1 em { font-style: italic; color: var(--teja); font-weight: 400; }
 header.hero p.lead { font-size: 18px; color: var(--ink-soft); max-width: 640px; }
@@ -179,7 +179,7 @@ header.hero .meta strong { color: var(--ink); font-weight: 600; }
   font-family: 'JetBrains Mono', monospace;
   font-size: 11px;
   letter-spacing: 2px;
-  color: var(--teja);
+  color: var(--teja-texto);
   text-transform: uppercase;
   margin-bottom: 8px;
 }
@@ -218,7 +218,7 @@ header.hero .meta strong { color: var(--ink); font-weight: 600; }
   font-family: 'JetBrains Mono', monospace;
   font-size: 11px;
   letter-spacing: 2px;
-  color: var(--teja);
+  color: var(--teja-texto);
   text-transform: uppercase;
   margin-bottom: 8px;
 }
@@ -244,7 +244,7 @@ header.hero .meta strong { color: var(--ink); font-weight: 600; }
 .callout-warn { background: rgba(232,182,71,0.10); border: 1px solid rgba(232,182,71,0.30); }
 .callout-warn p strong { color: #8a6d1a; }
 .callout-key { background: rgba(210,85,42,0.07); border: 1px solid rgba(210,85,42,0.20); }
-.callout-key p strong { color: var(--teja); }
+.callout-key p strong { color: var(--teja-texto); }
 
 /* ── TWO COLS ── */
 .cols2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin: 22px 0; }
@@ -260,7 +260,7 @@ header.hero .meta strong { color: var(--ink); font-weight: 600; }
   font-family: 'Fraunces', serif;
   font-size: 19px;
   margin: 0 0 10px;
-  color: var(--teja);
+  color: var(--teja-texto);
 }
 .col-card h4.azul { color: var(--blue); }
 .col-card p { font-size: 14.5px; margin-bottom: 8px; }
@@ -405,7 +405,7 @@ td.mal { color: var(--err); font-weight: 600; }
 .glos { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 24px; margin-top: 32px; }
 .glos h3 { font-family: 'Fraunces', serif; font-size: 22px; margin-bottom: 14px; color: var(--ink); }
 .glos dl { display: grid; gap: 12px; }
-.glos dt { font-family: 'Fraunces', serif; font-weight: 700; color: var(--teja); font-size: 16px; }
+.glos dt { font-family: 'Fraunces', serif; font-weight: 700; color: var(--teja-texto); font-size: 16px; }
 .glos dd { color: var(--ink-soft); font-size: 14.5px; margin-left: 0; }
 
 /* ── FOOTER ── */
@@ -417,7 +417,7 @@ footer.book-foot {
   font-size: 13px;
   color: var(--ink-soft);
 }
-footer.book-foot a { color: var(--teja); text-decoration: none; }
+footer.book-foot a { color: var(--teja-texto); text-decoration: none; }
 footer.book-foot a:hover { color: var(--teja-soft); }
 footer.book-foot .v { font-family: 'JetBrains Mono', monospace; font-size: 11px; opacity: 0.6; }
 
@@ -1343,7 +1343,7 @@ footer.book-foot .v { font-family: 'JetBrains Mono', monospace; font-size: 11px;
     <div class="keybox">
       <div class="ktit">Definición</div>
       <p>La <strong>escala</strong> es la relación entre el <strong>tamaño del dibujo</strong> y el <strong>tamaño real</strong> del objeto.</p>
-      <p style="font-family:'JetBrains Mono',monospace;font-size:18px;text-align:center;margin-top:10px;color:var(--teja);font-weight:600;">E = tamaño dibujo / tamaño real</p>
+      <p style="font-family:'JetBrains Mono',monospace;font-size:18px;text-align:center;margin-top:10px;color:var(--teja-texto);font-weight:600;">E = tamaño dibujo / tamaño real</p>
     </div>
 
     <h4>Tipos de escala</h4>
@@ -1351,19 +1351,19 @@ footer.book-foot .v { font-family: 'JetBrains Mono', monospace; font-size: 11px;
     <div class="cols3">
       <div class="col-card">
         <h4 style="font-size:17px;">Escala natural</h4>
-        <p style="font-family:'JetBrains Mono',monospace;font-size:18px;color:var(--teja);font-weight:600;">E = 1:1</p>
+        <p style="font-family:'JetBrains Mono',monospace;font-size:18px;color:var(--teja-texto);font-weight:600;">E = 1:1</p>
         <p>El dibujo tiene el <strong>mismo tamaño</strong> que el objeto real. 1 cm en el papel = 1 cm en la realidad.</p>
         <p style="font-size:13px;color:var(--ink-soft);"><em>Ej: una pieza de Lego.</em></p>
       </div>
       <div class="col-card">
         <h4 style="font-size:17px;">Escala de reducción</h4>
-        <p style="font-family:'JetBrains Mono',monospace;font-size:18px;color:var(--teja);font-weight:600;">E = 1:N <span style="font-size:13px;">(N&gt;1)</span></p>
+        <p style="font-family:'JetBrains Mono',monospace;font-size:18px;color:var(--teja-texto);font-weight:600;">E = 1:N <span style="font-size:13px;">(N&gt;1)</span></p>
         <p>El dibujo es <strong>más pequeño</strong> que la realidad. Sirve para representar objetos grandes (casas, ciudades, coches).</p>
         <p style="font-size:13px;color:var(--ink-soft);"><em>Ej: 1:50 → el dibujo es 50 veces menor.</em></p>
       </div>
       <div class="col-card">
         <h4 style="font-size:17px;">Escala de ampliación</h4>
-        <p style="font-family:'JetBrains Mono',monospace;font-size:18px;color:var(--teja);font-weight:600;">E = N:1 <span style="font-size:13px;">(N&gt;1)</span></p>
+        <p style="font-family:'JetBrains Mono',monospace;font-size:18px;color:var(--teja-texto);font-weight:600;">E = N:1 <span style="font-size:13px;">(N&gt;1)</span></p>
         <p>El dibujo es <strong>más grande</strong> que la realidad. Sirve para representar objetos muy pequeños (insectos, chips).</p>
         <p style="font-size:13px;color:var(--ink-soft);"><em>Ej: 5:1 → el dibujo es 5 veces mayor.</em></p>
       </div>
@@ -1375,15 +1375,15 @@ footer.book-foot .v { font-family: 'JetBrains Mono', monospace; font-size: 11px;
     <div class="cols3">
       <div class="col-card">
         <h4 style="font-size:17px;">Ampliación</h4>
-        <p style="font-family:'JetBrains Mono',monospace;font-size:15px;color:var(--teja);font-weight:600;">2:1 · 5:1 · 10:1<br>20:1 · 50:1</p>
+        <p style="font-family:'JetBrains Mono',monospace;font-size:15px;color:var(--teja-texto);font-weight:600;">2:1 · 5:1 · 10:1<br>20:1 · 50:1</p>
       </div>
       <div class="col-card">
         <h4 style="font-size:17px;">Natural</h4>
-        <p style="font-family:'JetBrains Mono',monospace;font-size:15px;color:var(--teja);font-weight:600;">1:1</p>
+        <p style="font-family:'JetBrains Mono',monospace;font-size:15px;color:var(--teja-texto);font-weight:600;">1:1</p>
       </div>
       <div class="col-card">
         <h4 style="font-size:17px;">Reducción</h4>
-        <p style="font-family:'JetBrains Mono',monospace;font-size:15px;color:var(--teja);font-weight:600;">1:2 · 1:5 · 1:10<br>1:20 · 1:50 · 1:100<br>1:200 · 1:500 · 1:1000…</p>
+        <p style="font-family:'JetBrains Mono',monospace;font-size:15px;color:var(--teja-texto);font-weight:600;">1:2 · 1:5 · 1:10<br>1:20 · 1:50 · 1:100<br>1:200 · 1:500 · 1:1000…</p>
       </div>
     </div>
 

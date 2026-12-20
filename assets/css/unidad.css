@@ -28,7 +28,7 @@ body{font-family:var(--sans);font-size:10.8pt;line-height:1.7}
 /* ── Apartados / secciones ── */
 .apartado{margin:30px 0 22px;scroll-margin-top:120px}
 .apartado h2{font-family:var(--cond);font-size:1.4rem;font-weight:700;color:var(--principal);margin-bottom:14px;padding-bottom:6px;border-bottom:2px solid var(--principal)}
-.apartado h3{font-family:var(--cond);font-size:1.1rem;font-weight:700;color:var(--acento);margin:18px 0 8px;padding-left:9px;border-left:3px solid var(--principal);letter-spacing:.3px}
+.apartado h3{font-family:var(--cond);font-size:1.1rem;font-weight:700;color:#B35A00;margin:18px 0 8px;padding-left:9px;border-left:3px solid var(--principal);letter-spacing:.3px}
 .apartado h4{font-family:var(--sans);font-size:1rem;font-weight:700;color:var(--principal);margin:14px 0 6px}
 .apartado p{margin-bottom:10px}
 .apartado ul,.apartado ol{margin:8px 0 14px 24px}
@@ -39,7 +39,7 @@ body{font-family:var(--sans);font-size:10.8pt;line-height:1.7}
 .seccion{margin:30px 0;padding:18px 20px;background:#fff;border:1px solid var(--bd);border-radius:8px;break-inside:avoid}
 .seccion h2{font-family:var(--cond);font-size:1.2rem;font-weight:700;color:var(--principal);margin-bottom:12px;display:flex;align-items:center;gap:10px}
 .seccion h2 .num{font-family:var(--cond);font-weight:700;font-size:1.1rem;background:var(--principal);color:#fff;width:36px;height:36px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
-.seccion h3{font-family:var(--cond);font-size:1.05rem;color:var(--acento);margin:14px 0 6px}
+.seccion h3{font-family:var(--cond);font-size:1.05rem;color:#B35A00;margin:14px 0 6px}
 .seccion p{margin-bottom:8px}
 
 /* ── Enunciado ── */
