@@ -596,7 +596,7 @@ function renderEjercicio(bloque, idx, ej) {
     if (p.tipo === 'select') {
       preguntasHTML += `
         <div class="pregunta" id="${qId}-wrap">
-          <label>${p.label}${p.unidad ? `<span class="unidad">${p.unidad}</span>` : ''}</label>
+          <label for="${qId}">${p.label}${p.unidad ? `<span class="unidad">${p.unidad}</span>` : ''}</label>
           <select id="${qId}">
             <option value="">— elige —</option>
             ${p.opciones.map(o => `<option value="${String(o).replace(/"/g, '&quot;')}">${o}</option>`).join('')}
@@ -607,7 +607,7 @@ function renderEjercicio(bloque, idx, ej) {
     } else {
       preguntasHTML += `
         <div class="pregunta" id="${qId}-wrap">
-          <label>${p.label}${p.unidad ? `<span class="unidad">${p.unidad}</span>` : ''}</label>
+          <label for="${qId}">${p.label}${p.unidad ? `<span class="unidad">${p.unidad}</span>` : ''}</label>
           <input type="text" id="${qId}" placeholder="...">
           <button class="check" onclick="comprobar('${qId}', ${bloque}, ${idx}, ${pi})">Comprobar</button>
           <div class="feedback" id="${qId}-fb"></div>
