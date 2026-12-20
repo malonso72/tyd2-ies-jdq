@@ -760,7 +760,7 @@ function renderBloque(num) {
   const cont = sec.querySelector(`#ej-bloque-${n}`);
   banco[n].ejs.forEach((ej, i) => cont.appendChild(renderEjercicio(n, i, ej)));
 });
-[13].forEach(n => {
+[13].filter(n => banco[n]).forEach(n => {
   const sec = renderBloque(n);
   document.getElementById('parte-5-bloques').appendChild(sec);
   const cont = sec.querySelector(`#ej-bloque-${n}`);
