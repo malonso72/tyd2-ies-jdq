@@ -153,3 +153,5 @@ details.criterios .criterios-body{padding:14px 18px;border:1px solid var(--bd);b
 .bg.filas .bc .bn{font-size:.82rem;color:#5E6B7C;line-height:1.38}
 /* Dentro de .hub-main, el bloque Saber/Hacer/Aplicar usa el mismo borde que los recursos (dic-2026) */
 .hub-main .aprender-grid{max-width:none;padding:0}
+/* Saber/Hacer/Aplicar plegado en «Qué se aprende y con qué se evalúa» (dic-2026) */
+details.criterios .aprender-grid{margin:0;padding:0;max-width:none}
